@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """A dog's one-line Yelp review of bath time.
 
-The review is written in a dog's voice: smells, stolen mud and a towel
-ambush drive the verdict, and the star rating itself is part of the joke.
+The review is written in a dog's voice: a rapid list of three dog
+grievances (smell, stolen mud, towel ambush) sets up the verdict, and
+the star rating appears exactly once, inside the punchline \u2014 the
+dog isn't sparing the bath, it's sparing the rubber duck's feelings.
 """
 
-ENTRY = "One star. The bath smells like lavender, steals my mud, and ends with a towel ambush \u2014 I give it one star because zero stars would hurt the rubber duck's feelings."
+ENTRY = "Smelled like lavender, stole my mud, ended in a towel ambush. One star \u2014 zero would hurt the rubber duck's feelings."
 
 
 def main():
